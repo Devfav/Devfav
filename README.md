@@ -22,4 +22,4 @@ A fake finance server on a Raspberry Pi 4, isolated on its own lab network. It l
 
 ### Connect
 
-- [LinkedIn](https://www.linkedin.com/in/favour-eboh-56588a252)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin)](https://www.linkedin.com/in/favour-eboh-913929401/) [![Padlet Portfolio](https://img.shields.io/badge/Portfolio-Padlet-blue)](https://padlet.com/fuzoma477/favour-iheanyi-eboh-cybersecurity-portfolio-s0269u6451gmi0s14ljw)
